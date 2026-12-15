@@ -5,11 +5,11 @@
 
 Languages:
 ```text
-Lapse           14h 54m 0s   ████████████████████░░░░░  79.89%
-Objective-C++   3h 19m 0s    █████░░░░░░░░░░░░░░░░░░░░  17.81%
-C++             1h 16m 0s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.86%
-Markdown        8m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.72%
-Ignore List     3m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.35%
+Lapse           19h 37m 0s   ███████████████████████░░  88.24%
+Objective-C++   2h 9m 0s     ███░░░░░░░░░░░░░░░░░░░░░░  9.67%
+C++             58m 0s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.41%
+Markdown        10m 0s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.75%
+KiCad Layout    4m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.30%
 ```
 <!---
 Cherrytree56567/Cherrytree56567 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
